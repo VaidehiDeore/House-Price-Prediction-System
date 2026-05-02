@@ -1,0 +1,12 @@
+{
+    "Linear Regression": {
+        "MAE": 1676637.5,
+        "RMSE": 2344475.33,
+        "R2 Score": 0.9235
+    },
+    "Random Forest Regressor": {
+        "MAE": 477180.04,
+        "RMSE": 581727.7,
+        "R2 Score": 0.9953
+    }
+}
